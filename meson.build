@@ -1,7 +1,7 @@
 project(
 	'swaylock-plugin',
 	'c',
-	version: '1.8.7',
+	version: '1.8.8',
 	license: 'MIT',
 	meson_version: '>=0.59.0',
 	default_options: [
